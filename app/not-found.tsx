@@ -1,0 +1,1 @@
+export default function NotFound() { return <div className="site"><div className="wrap nf"><h1>Cette page a fondu</h1><p>L&apos;adresse a changé, ou la création n&apos;est plus présentée.</p><a href="/creations" className="btn">Voir nos créations</a></div></div>; }

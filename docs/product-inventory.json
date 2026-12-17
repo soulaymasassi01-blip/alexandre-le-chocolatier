@@ -1,0 +1,1888 @@
+[
+ {
+  "nom": "Calendrier de l'Avent",
+  "reference": "calendrier-de-l-avent",
+  "description": "Vingt-quatre cases dessinées avec le studio Bakoo, vingt-quatre chocolats différents : bonbons, mendiants, orangettes, éclats. Un livre de kraft et de bordeaux, fermé d'un ruban de coton.",
+  "categories": [
+   "coffrets"
+  ],
+  "collections": [
+   "fin-annee"
+  ],
+  "prix_dt": 120,
+  "statut_prix": "Fictif, valeur de démonstration",
+  "unite": "",
+  "poids": null,
+  "format": "Boîte livre, ruban coton",
+  "pieces": 24,
+  "saveur": null,
+  "variantes": [],
+  "disponibilite": "commande",
+  "personnalisable": false,
+  "verification": "confirmee",
+  "publication": "publie",
+  "photos": [
+   "avent-boite.webp",
+   "avent-ouvert.webp",
+   "avent-cases.webp"
+  ],
+  "source": "https://www.instagram.com/p/DgiTIr6DRSn/",
+  "date_publication": "2026-12-04",
+  "note": "Annoncé « toujours disponible » le 4 décembre 2026."
+ },
+ {
+  "nom": "Coffret de fin d’année",
+  "reference": "coffret-de-fin-d-annee",
+  "description": "Le coffret blanc de la maison, glissé dans un étui bordeaux aux motifs de sapin et de boules géométriques. Pour les entreprises, les couleurs et l'étui s'adaptent à votre identité.",
+  "categories": [
+   "coffrets"
+  ],
+  "collections": [
+   "fin-annee"
+  ],
+  "prix_dt": 62,
+  "statut_prix": "Fictif, valeur de démonstration",
+  "unite": "",
+  "poids": null,
+  "format": "Étui illustré",
+  "pieces": 16,
+  "saveur": null,
+  "variantes": [],
+  "disponibilite": "commande",
+  "personnalisable": true,
+  "verification": "confirmee",
+  "publication": "publie",
+  "photos": [
+   "coffret-noel.webp",
+   "noel-partage.webp",
+   "bonbons-noel-coupes.webp"
+  ],
+  "source": "https://www.instagram.com/p/DfaIVTsjUJr/",
+  "date_publication": "2026-11-06",
+  "note": "Nombre de pièces à confirmer."
+ },
+ {
+  "nom": "Bonbons de fin d'année",
+  "reference": "bonbons-de-fin-d-annee",
+  "description": "Six bonbons aux coques mouchetées de vert sapin, de rouge et d'ivoire. Chacun sa couleur, chacun son cœur.",
+  "categories": [
+   "bonbons"
+  ],
+  "collections": [
+   "fin-annee"
+  ],
+  "prix_dt": 22,
+  "statut_prix": "Fictif, valeur de démonstration",
+  "unite": "",
+  "poids": null,
+  "format": "Assortiment",
+  "pieces": 6,
+  "saveur": "Six saveurs",
+  "variantes": [
+   "Chocolat noir, amande",
+   "Chocolat noir, pistache",
+   "Chocolat blanc, citron vert",
+   "Chocolat au lait, noisette",
+   "Chocolat au lait, spéculoos",
+   "Chocolat noir, caramel au beurre salé"
+  ],
+  "disponibilite": "saison",
+  "personnalisable": false,
+  "verification": "confirmee",
+  "publication": "publie",
+  "photos": [
+   "bonbons-noel.webp",
+   "bonbons-noel-coupes.webp"
+  ],
+  "source": "https://www.instagram.com/p/Dg-aFeEjUro/",
+  "date_publication": "2026-12-15",
+  "note": null
+ },
+ {
+  "nom": "Tablette sapin",
+  "reference": "tablette-sapin",
+  "description": "Une tablette de chocolat noir dont les bulles en relief dessinent un sapin. Elle se casse au dessert, ou se suspend à une promesse.",
+  "categories": [
+   "tablettes"
+  ],
+  "collections": [
+   "fin-annee"
+  ],
+  "prix_dt": 22,
+  "statut_prix": "Fictif, valeur de démonstration",
+  "unite": "",
+  "poids": null,
+  "format": null,
+  "pieces": null,
+  "saveur": "Chocolat noir",
+  "variantes": [],
+  "disponibilite": "passee",
+  "personnalisable": false,
+  "verification": "a_verifier",
+  "publication": "publie",
+  "photos": [
+   "tablette-sapin.webp",
+   "table-noel.webp"
+  ],
+  "source": "https://www.instagram.com/p/DSdOyqbjaGK/",
+  "date_publication": "2025-12-19",
+  "note": "Nom descriptif provisoire. Vue en décembre 2025, retour 2026 à confirmer."
+ },
+ {
+  "nom": "Tablette praliné noisette et grué",
+  "reference": "tablette-praline-noisette-et-grue",
+  "description": "Coque de chocolat noir, praliné noisette fait maison, éclats de grué de cacao pour le croquant. La tablette signature, en cinq barres à partager net.",
+  "categories": [
+   "tablettes"
+  ],
+  "collections": [
+   "signature"
+  ],
+  "prix_dt": 20,
+  "statut_prix": "Relevé sur une étiquette (photo du catalogue, date inconnue), à vérifier",
+  "unite": "",
+  "poids": null,
+  "format": null,
+  "pieces": null,
+  "saveur": "Noir, praliné noisette",
+  "variantes": [],
+  "disponibilite": "commande",
+  "personnalisable": false,
+  "verification": "confirmee",
+  "publication": "publie",
+  "photos": [
+   "tablette-praline.webp"
+  ],
+  "source": "https://www.instagram.com/p/Dc4BnXtiHHW/",
+  "date_publication": "2026-09-04",
+  "note": null
+ },
+ {
+  "nom": "Tablette pistache et kunafa",
+  "reference": "tablette-pistache-et-kunafa",
+  "description": "Sous une coque de chocolat épaisse, un praliné pistache où craquent des cheveux d'ange dorés. À casser avec les mains, sans élégance inutile.",
+  "categories": [
+   "tablettes"
+  ],
+  "collections": [
+   "signature"
+  ],
+  "prix_dt": 28,
+  "statut_prix": "Fictif, valeur de démonstration",
+  "unite": "",
+  "poids": null,
+  "format": null,
+  "pieces": null,
+  "saveur": "Noir, pistache, kunafa",
+  "variantes": [],
+  "disponibilite": "commande",
+  "personnalisable": false,
+  "verification": "confirmee",
+  "publication": "publie",
+  "photos": [
+   "dubai-tablette.webp",
+   "dubai-barres.webp"
+  ],
+  "source": "https://www.instagram.com/p/Dc_w1aDjXDn/",
+  "date_publication": "2026-09-07",
+  "note": null
+ },
+ {
+  "nom": "Barres Dubaï",
+  "reference": "barres-dubai",
+  "description": "Le chocolat Dubaï de la maison, en barres individuelles zébrées de vert pistache.",
+  "categories": [
+   "tablettes"
+  ],
+  "collections": [
+   "signature"
+  ],
+  "prix_dt": 9,
+  "statut_prix": "Fictif, valeur de démonstration",
+  "unite": "la barre",
+  "poids": null,
+  "format": null,
+  "pieces": null,
+  "saveur": "Lait, pistache",
+  "variantes": [],
+  "disponibilite": "boutique",
+  "personnalisable": false,
+  "verification": "confirmee",
+  "publication": "publie",
+  "photos": [
+   "dubai-barres.webp"
+  ],
+  "source": "https://www.instagram.com/p/DPGmR4JjTIb/",
+  "date_publication": "2025-09-27",
+  "note": null
+ },
+ {
+  "nom": "Tablette cœurs",
+  "reference": "tablette-coeurs",
+  "description": "Une vingtaine de cœurs serrés les uns contre les autres, en chocolat noir. Née pour la Saint-Valentin avec un cœur caramel, reprise en commande d'entreprise pour Octobre rose.",
+  "categories": [
+   "tablettes"
+  ],
+  "collections": [
+   "saint-valentin"
+  ],
+  "prix_dt": 24,
+  "statut_prix": "Fictif, valeur de démonstration",
+  "unite": "",
+  "poids": null,
+  "format": null,
+  "pieces": null,
+  "saveur": "Noir, caramel",
+  "variantes": [],
+  "disponibilite": "commande",
+  "personnalisable": true,
+  "verification": "confirmee",
+  "publication": "publie",
+  "photos": [
+   "tablette-coeurs-fleurs.webp",
+   "tablette-coeurs.webp"
+  ],
+  "source": "https://www.instagram.com/p/DdWLd1RDXxT/",
+  "date_publication": "2026-09-16",
+  "note": null
+ },
+ {
+  "nom": "Tablette blanche, pistache et fruits rouges",
+  "reference": "tablette-blanche-pistache-et-fruits-rouges",
+  "description": "Bords festonnés, chocolat blanc, pistaches entières et fruits rouges posés un à un. Créée pour la fête des Mères.",
+  "categories": [
+   "tablettes"
+  ],
+  "collections": [
+   "printemps"
+  ],
+  "prix_dt": 24,
+  "statut_prix": "Fictif, valeur de démonstration",
+  "unite": "",
+  "poids": null,
+  "format": null,
+  "pieces": null,
+  "saveur": "Blanc, pistache, fruits rouges",
+  "variantes": [],
+  "disponibilite": "passee",
+  "personnalisable": false,
+  "verification": "a_verifier",
+  "publication": "publie",
+  "photos": [
+   "tablette-blanche.webp"
+  ],
+  "source": "https://www.instagram.com/p/DY5NGwoDZmZ/",
+  "date_publication": "2026-05-28",
+  "note": "Nom descriptif provisoire."
+ },
+ {
+  "nom": "Chocolate Letters",
+  "reference": "chocolate-letters",
+  "description": "Un chocolat au lait parsemé de framboise et de perles, dans un étui qui s'envoie comme une lettre.",
+  "categories": [
+   "tablettes"
+  ],
+  "collections": [
+   "saint-valentin"
+  ],
+  "prix_dt": 22,
+  "statut_prix": "Fictif, valeur de démonstration",
+  "unite": "",
+  "poids": "100 g",
+  "format": null,
+  "pieces": null,
+  "saveur": "Chocolat au lait",
+  "variantes": [],
+  "disponibilite": "passee",
+  "personnalisable": false,
+  "verification": "confirmee",
+  "publication": "publie",
+  "photos": [
+   "chocolate-letters.webp"
+  ],
+  "source": "https://www.instagram.com/p/DUjFO7KDVIx/",
+  "date_publication": "2026-02-09",
+  "note": null
+ },
+ {
+  "nom": "Mini tablettes aux fruits rouges",
+  "reference": "mini-tablettes-aux-fruits-rouges",
+  "description": "Des carrés fins de chocolat noir, une touche de fruits rouges acidulés et un craquant net.",
+  "categories": [
+   "tablettes"
+  ],
+  "collections": [
+   "saint-valentin"
+  ],
+  "prix_dt": 14,
+  "statut_prix": "Fictif, valeur de démonstration",
+  "unite": "",
+  "poids": null,
+  "format": null,
+  "pieces": null,
+  "saveur": "Noir, fruits rouges",
+  "variantes": [],
+  "disponibilite": "passee",
+  "personnalisable": false,
+  "verification": "confirmee",
+  "publication": "publie",
+  "photos": [
+   "mini-tablettes.webp"
+  ],
+  "source": "https://www.instagram.com/p/DUandLsDU9V/",
+  "date_publication": "2026-02-06",
+  "note": null
+ },
+ {
+  "nom": "Sweet, par The Inkman",
+  "reference": "sweet-par-the-inkman",
+  "description": "Le mot « Sweet » calligraphié par The Inkman, imprimé en relief sur une tablette numérotée. Présentée dans un livre de toile bleu nuit noué de satin, et exposée chez Archivart.",
+  "categories": [
+   "tablettes"
+  ],
+  "collections": [
+   "inkman"
+  ],
+  "prix_dt": null,
+  "statut_prix": "Fictif, valeur de démonstration",
+  "unite": "",
+  "poids": null,
+  "format": "Coffret livre, édition numérotée",
+  "pieces": null,
+  "saveur": null,
+  "variantes": [],
+  "disponibilite": "passee",
+  "personnalisable": false,
+  "verification": "confirmee",
+  "publication": "publie",
+  "photos": [
+   "inkman-tablette.webp",
+   "inkman-livre.webp"
+  ],
+  "source": "https://www.instagram.com/reel/DaAW54BNKkw/",
+  "date_publication": "2026-06-25",
+  "note": null
+ },
+ {
+  "nom": "Coffret 4 pièces",
+  "reference": "coffret-4-pieces",
+  "description": "Quatre bonbons signature dans un écrin carré. La petite attention qui ne passe pas inaperçue.",
+  "categories": [
+   "coffrets"
+  ],
+  "collections": [
+   "signature"
+  ],
+  "prix_dt": 15,
+  "statut_prix": "Relevé sur une étiquette (photo du catalogue, date inconnue), à vérifier",
+  "unite": "",
+  "poids": null,
+  "format": null,
+  "pieces": 4,
+  "saveur": null,
+  "variantes": [],
+  "disponibilite": "boutique",
+  "personnalisable": true,
+  "verification": "confirmee",
+  "publication": "publie",
+  "photos": [
+   "coffret-4.webp",
+   "entreprise-bureau.webp"
+  ],
+  "source": "https://drive.google.com/file/d/18Jo_pZR5mu15wWqXvhAdx0RkAPNuTNVe/view",
+  "date_publication": null,
+  "note": null
+ },
+ {
+  "nom": "Coffret 6 pièces",
+  "reference": "coffret-6-pieces",
+  "description": "Une réglette de six bonbons, à offrir en fin de dîner ou à garder pour soi.",
+  "categories": [
+   "coffrets"
+  ],
+  "collections": [
+   "signature"
+  ],
+  "prix_dt": 22,
+  "statut_prix": "Relevé sur une étiquette (photo du catalogue, date inconnue), à vérifier",
+  "unite": "",
+  "poids": null,
+  "format": null,
+  "pieces": 6,
+  "saveur": null,
+  "variantes": [],
+  "disponibilite": "boutique",
+  "personnalisable": true,
+  "verification": "confirmee",
+  "publication": "publie",
+  "photos": [
+   "coffret-6.webp"
+  ],
+  "source": "https://drive.google.com/file/d/18Jo_pZR5mu15wWqXvhAdx0RkAPNuTNVe/view",
+  "date_publication": null,
+  "note": null
+ },
+ {
+  "nom": "Coffret 12 pièces",
+  "reference": "coffret-12-pieces",
+  "description": "Le format emblématique : une pièce de chaque saveur signature, sur deux rangs.",
+  "categories": [
+   "coffrets"
+  ],
+  "collections": [
+   "signature"
+  ],
+  "prix_dt": 42,
+  "statut_prix": "Relevé sur une étiquette (photo du catalogue, date inconnue), à vérifier",
+  "unite": "",
+  "poids": null,
+  "format": null,
+  "pieces": 12,
+  "saveur": null,
+  "variantes": [],
+  "disponibilite": "boutique",
+  "personnalisable": true,
+  "verification": "confirmee",
+  "publication": "publie",
+  "photos": [
+   "coffret-12.webp",
+   "coupes.webp"
+  ],
+  "source": "https://drive.google.com/file/d/18Jo_pZR5mu15wWqXvhAdx0RkAPNuTNVe/view",
+  "date_publication": null,
+  "note": null
+ },
+ {
+  "nom": "Coffret 16 pièces",
+  "reference": "coffret-16-pieces",
+  "description": "Un carré généreux de quatre sur quatre, pensé pour la table du salon.",
+  "categories": [
+   "coffrets"
+  ],
+  "collections": [
+   "signature"
+  ],
+  "prix_dt": 56,
+  "statut_prix": "Relevé sur une étiquette (photo du catalogue, date inconnue), à vérifier",
+  "unite": "",
+  "poids": null,
+  "format": null,
+  "pieces": 16,
+  "saveur": null,
+  "variantes": [],
+  "disponibilite": "boutique",
+  "personnalisable": true,
+  "verification": "confirmee",
+  "publication": "publie",
+  "photos": [
+   "coffret-16.webp"
+  ],
+  "source": "https://drive.google.com/file/d/18Jo_pZR5mu15wWqXvhAdx0RkAPNuTNVe/view",
+  "date_publication": null,
+  "note": null
+ },
+ {
+  "nom": "Coffret 24 pièces",
+  "reference": "coffret-24-pieces",
+  "description": "Le grand coffret de la maison : deux fois le tour des douze saveurs.",
+  "categories": [
+   "coffrets"
+  ],
+  "collections": [
+   "signature"
+  ],
+  "prix_dt": 82,
+  "statut_prix": "Relevé sur une étiquette (photo du catalogue, date inconnue), à vérifier",
+  "unite": "",
+  "poids": null,
+  "format": null,
+  "pieces": 24,
+  "saveur": null,
+  "variantes": [],
+  "disponibilite": "boutique",
+  "personnalisable": true,
+  "verification": "confirmee",
+  "publication": "publie",
+  "photos": [
+   "coffret-24.webp"
+  ],
+  "source": "https://drive.google.com/file/d/18Jo_pZR5mu15wWqXvhAdx0RkAPNuTNVe/view",
+  "date_publication": null,
+  "note": null
+ },
+ {
+  "nom": "Coffret Tulipe",
+  "reference": "coffret-tulipe",
+  "description": "Un bouquet qui ne fane pas : dix tulipes de chocolat posées sur leurs tiges imprimées, dans un coffret blanc.",
+  "categories": [
+   "coffrets"
+  ],
+  "collections": [
+   "signature",
+   "saint-valentin"
+  ],
+  "prix_dt": 68,
+  "statut_prix": "Fictif, valeur de démonstration",
+  "unite": "",
+  "poids": null,
+  "format": null,
+  "pieces": 10,
+  "saveur": null,
+  "variantes": [],
+  "disponibilite": "commande",
+  "personnalisable": false,
+  "verification": "confirmee",
+  "publication": "publie",
+  "photos": [
+   "coffret-tulipe.webp",
+   "coffret-tulipe-ouvert.webp"
+  ],
+  "source": "https://www.instagram.com/p/DUocqmCjeaR/",
+  "date_publication": "2026-02-11",
+  "note": "Cité à nouveau dans la publication du 6 novembre 2026."
+ },
+ {
+  "nom": "Coffret Printemps",
+  "reference": "coffret-printemps",
+  "description": "Un étui semé de fleurs des champs, douze bonbons marbrés à l'intérieur : éclats de fruits, pointes de praliné.",
+  "categories": [
+   "coffrets"
+  ],
+  "collections": [
+   "printemps"
+  ],
+  "prix_dt": 48,
+  "statut_prix": "Fictif, valeur de démonstration",
+  "unite": "",
+  "poids": null,
+  "format": null,
+  "pieces": 12,
+  "saveur": null,
+  "variantes": [],
+  "disponibilite": "passee",
+  "personnalisable": false,
+  "verification": "confirmee",
+  "publication": "publie",
+  "photos": [
+   "coffret-printemps.webp",
+   "etui-printemps.webp"
+  ],
+  "source": "https://www.instagram.com/p/DXWc3SQDdid/",
+  "date_publication": "2026-04-20",
+  "note": null
+ },
+ {
+  "nom": "Cycle Lunaire",
+  "reference": "cycle-lunaire",
+  "description": "Une boîte noire ajourée aux phases de la lune. Dessous, des chocolats sculptés pour chacune d'elles. Imaginée pour Ramadan avec le studio Bakoo.",
+  "categories": [
+   "coffrets"
+  ],
+  "collections": [
+   "ramadan"
+  ],
+  "prix_dt": 105,
+  "statut_prix": "Relevé sur une étiquette (photo du catalogue, date inconnue), à vérifier",
+  "unite": "",
+  "poids": null,
+  "format": "Boîte noire ajourée",
+  "pieces": null,
+  "saveur": null,
+  "variantes": [],
+  "disponibilite": "passee",
+  "personnalisable": false,
+  "verification": "confirmee",
+  "publication": "publie",
+  "photos": [
+   "cycle-lunaire.webp"
+  ],
+  "source": "https://www.instagram.com/reel/DVtFkZCjRVn/",
+  "date_publication": "2026-03-10",
+  "note": "Prix : étiquette lue sous un coffret noir de la photo de boutique, correspondance à confirmer. Date approximative."
+ },
+ {
+  "nom": "Coffret Automne",
+  "reference": "coffret-automne",
+  "description": "Glands, champignons, marrons et bûches : sept formes cueillies en forêt, dans un étui aux couleurs de feuilles.",
+  "categories": [
+   "coffrets"
+  ],
+  "collections": [
+   "automne"
+  ],
+  "prix_dt": 45,
+  "statut_prix": "Fictif, valeur de démonstration",
+  "unite": "",
+  "poids": null,
+  "format": null,
+  "pieces": null,
+  "saveur": null,
+  "variantes": [],
+  "disponibilite": "passee",
+  "personnalisable": false,
+  "verification": "confirmee",
+  "publication": "publie",
+  "photos": [
+   "coffret-automne.webp",
+   "automne-champignons.webp"
+  ],
+  "source": "https://www.instagram.com/p/DP1tgNGDaRd/",
+  "date_publication": "2025-10-15",
+  "note": null
+ },
+ {
+  "nom": "Coffret dix-huit cœurs",
+  "reference": "coffret-dix-huit-coeurs",
+  "description": "Dix-huit cœurs, lisses ou taillés à facettes, du rouge vif au brun profond.",
+  "categories": [
+   "coffrets"
+  ],
+  "collections": [
+   "saint-valentin"
+  ],
+  "prix_dt": 65,
+  "statut_prix": "Fictif, valeur de démonstration",
+  "unite": "",
+  "poids": null,
+  "format": null,
+  "pieces": 18,
+  "saveur": null,
+  "variantes": [],
+  "disponibilite": "passee",
+  "personnalisable": false,
+  "verification": "confirmee",
+  "publication": "publie",
+  "photos": [
+   "coffret-18-coeurs.webp",
+   "coeur-main.webp"
+  ],
+  "source": "https://www.instagram.com/p/DUeFf7tDco2/",
+  "date_publication": "2026-02-07",
+  "note": null
+ },
+ {
+  "nom": "Coffret quatre cœurs",
+  "reference": "coffret-quatre-coeurs",
+  "description": "Quatre cœurs et un ruban rouge frappé du logo.",
+  "categories": [
+   "coffrets"
+  ],
+  "collections": [
+   "saint-valentin"
+  ],
+  "prix_dt": 18,
+  "statut_prix": "Fictif, valeur de démonstration",
+  "unite": "",
+  "poids": null,
+  "format": null,
+  "pieces": 4,
+  "saveur": null,
+  "variantes": [],
+  "disponibilite": "passee",
+  "personnalisable": false,
+  "verification": "confirmee",
+  "publication": "publie",
+  "photos": [
+   "coffret-4-coeurs.webp"
+  ],
+  "source": "https://www.instagram.com/p/DULWYkajSjs/",
+  "date_publication": "2026-01-31",
+  "note": null
+ },
+ {
+  "nom": "Coffret Enveloppe",
+  "reference": "coffret-enveloppe",
+  "description": "Un coffret plié comme une lettre d'amour, bordé de rouge. À l'intérieur, des bonbons en forme de cœur.",
+  "categories": [
+   "coffrets"
+  ],
+  "collections": [
+   "saint-valentin"
+  ],
+  "prix_dt": 46,
+  "statut_prix": "Fictif, valeur de démonstration",
+  "unite": "",
+  "poids": null,
+  "format": null,
+  "pieces": null,
+  "saveur": null,
+  "variantes": [],
+  "disponibilite": "passee",
+  "personnalisable": false,
+  "verification": "confirmee",
+  "publication": "publie",
+  "photos": [
+   "coffret-enveloppe.webp",
+   "coeur-main.webp"
+  ],
+  "source": "https://www.instagram.com/reel/DT57YiJjXqm/",
+  "date_publication": "2026-01-25",
+  "note": "Date approximative."
+ },
+ {
+  "nom": "Coffret Bakoo, papeterie et chocolat",
+  "reference": "coffret-bakoo-papeterie-et-chocolat",
+  "description": "Un carnet, une tablette de chocolat au lait, un étui graphique : le cadeau d'entreprise imaginé avec le studio de papeterie Bakoo.",
+  "categories": [
+   "coffrets"
+  ],
+  "collections": [
+   "bakoo"
+  ],
+  "prix_dt": null,
+  "statut_prix": "Fictif, valeur de démonstration",
+  "unite": "",
+  "poids": null,
+  "format": null,
+  "pieces": null,
+  "saveur": null,
+  "variantes": [],
+  "disponibilite": "commande",
+  "personnalisable": true,
+  "verification": "confirmee",
+  "publication": "publie",
+  "photos": [
+   "bakoo-coffret.webp",
+   "bakoo-agendas.webp"
+  ],
+  "source": "https://www.instagram.com/reel/DRmXNWKjiYn/",
+  "date_publication": "2025-11-28",
+  "note": "Date approximative."
+ },
+ {
+  "nom": "Granite",
+  "reference": "granite",
+  "description": "Fruits rouges acidulés et citron, sous une coque de chocolat au lait.",
+  "categories": [
+   "bonbons"
+  ],
+  "collections": [
+   "ete"
+  ],
+  "prix_dt": 4,
+  "statut_prix": "Fictif, valeur de démonstration",
+  "unite": "la pièce",
+  "poids": null,
+  "format": null,
+  "pieces": null,
+  "saveur": "Lait, fruits rouges, citron",
+  "variantes": [],
+  "disponibilite": "boutique",
+  "personnalisable": false,
+  "verification": "confirmee",
+  "publication": "publie",
+  "photos": [
+   "granite.webp",
+   "ete.webp"
+  ],
+  "source": "https://www.instagram.com/p/DcVv6ZvDX8h/",
+  "date_publication": "2026-08-22",
+  "note": null
+ },
+ {
+  "nom": "Exotique",
+  "reference": "exotique",
+  "description": "Le fruit de la passion réveille la rondeur de la mangue, dans une coque fine et brillante.",
+  "categories": [
+   "bonbons"
+  ],
+  "collections": [
+   "ete"
+  ],
+  "prix_dt": 4,
+  "statut_prix": "Fictif, valeur de démonstration",
+  "unite": "la pièce",
+  "poids": null,
+  "format": null,
+  "pieces": null,
+  "saveur": "Mangue, fruit de la passion",
+  "variantes": [],
+  "disponibilite": "boutique",
+  "personnalisable": false,
+  "verification": "confirmee",
+  "publication": "publie",
+  "photos": [
+   "exotique.webp",
+   "ete.webp"
+  ],
+  "source": "https://www.instagram.com/p/DclkBrNDY6L/",
+  "date_publication": "2026-08-28",
+  "note": null
+ },
+ {
+  "nom": "Piña Colada",
+  "reference": "pina-colada",
+  "description": "Ganache à la noix de coco, confit d'ananas, chocolat blanc. Une coque bleue et jaune, comme une bille.",
+  "categories": [
+   "bonbons"
+  ],
+  "collections": [
+   "ete"
+  ],
+  "prix_dt": 4,
+  "statut_prix": "Fictif, valeur de démonstration",
+  "unite": "la pièce",
+  "poids": null,
+  "format": null,
+  "pieces": null,
+  "saveur": "Blanc, coco, ananas",
+  "variantes": [],
+  "disponibilite": "boutique",
+  "personnalisable": false,
+  "verification": "confirmee",
+  "publication": "publie",
+  "photos": [
+   "pina-colada.webp",
+   "ete.webp"
+  ],
+  "source": "https://www.instagram.com/p/DceUMx3DZS3/",
+  "date_publication": "2026-08-25",
+  "note": null
+ },
+ {
+  "nom": "Mojito",
+  "reference": "mojito",
+  "description": "Citron vert, menthe fraîche, coque jaune éclaboussée de noir.",
+  "categories": [
+   "bonbons"
+  ],
+  "collections": [
+   "ete"
+  ],
+  "prix_dt": 4,
+  "statut_prix": "Fictif, valeur de démonstration",
+  "unite": "la pièce",
+  "poids": null,
+  "format": null,
+  "pieces": null,
+  "saveur": "Citron vert, menthe",
+  "variantes": [],
+  "disponibilite": "boutique",
+  "personnalisable": false,
+  "verification": "confirmee",
+  "publication": "publie",
+  "photos": [
+   "mojito.webp",
+   "ete.webp"
+  ],
+  "source": "https://www.instagram.com/p/Dct08EsjZkV/",
+  "date_publication": "2026-08-31",
+  "note": null
+ },
+ {
+  "nom": "Baiser Tropical",
+  "reference": "baiser-tropical",
+  "description": "Le bonbon au kiwi de la collection d'été.",
+  "categories": [
+   "bonbons"
+  ],
+  "collections": [
+   "ete"
+  ],
+  "prix_dt": 4,
+  "statut_prix": "Fictif, valeur de démonstration",
+  "unite": "la pièce",
+  "poids": null,
+  "format": null,
+  "pieces": null,
+  "saveur": "Kiwi",
+  "variantes": [],
+  "disponibilite": "saison",
+  "personnalisable": false,
+  "verification": "a_verifier",
+  "publication": "brouillon",
+  "photos": [
+   "kiwi.webp"
+  ],
+  "source": "https://www.instagram.com/reel/DavgIKwjX4V/",
+  "date_publication": "2026-07-13",
+  "note": "Association nom et photo déduite par élimination : à valider avant publication. Date approximative."
+ },
+ {
+  "nom": "Bonbons de printemps",
+  "reference": "bonbons-de-printemps",
+  "description": "Cinq bonbons pastel, dont certains portent une vraie petite fleur pressée sur la coque.",
+  "categories": [
+   "bonbons"
+  ],
+  "collections": [
+   "printemps"
+  ],
+  "prix_dt": 20,
+  "statut_prix": "Fictif, valeur de démonstration",
+  "unite": "",
+  "poids": null,
+  "format": null,
+  "pieces": 5,
+  "saveur": null,
+  "variantes": [],
+  "disponibilite": "passee",
+  "personnalisable": false,
+  "verification": "confirmee",
+  "publication": "publie",
+  "photos": [
+   "bonbons-printemps.webp"
+  ],
+  "source": "https://www.instagram.com/p/DY-K1fgtkZr/",
+  "date_publication": "2026-05-30",
+  "note": null
+ },
+ {
+  "nom": "La Zriga",
+  "reference": "la-zriga",
+  "description": "Ganache au chocolat blanc parfumée à l'eau de géranium, éclats de noisette, coque de chocolat noir : le dessert des soirées tunisiennes, en une bouchée.",
+  "categories": [
+   "bonbons"
+  ],
+  "collections": [
+   "ramadan"
+  ],
+  "prix_dt": 4,
+  "statut_prix": "Fictif, valeur de démonstration",
+  "unite": "la pièce",
+  "poids": null,
+  "format": null,
+  "pieces": null,
+  "saveur": "Noir, géranium, noisette",
+  "variantes": [],
+  "disponibilite": "passee",
+  "personnalisable": false,
+  "verification": "confirmee",
+  "publication": "publie",
+  "photos": [
+   "zriga.webp"
+  ],
+  "source": "https://www.instagram.com/p/DVUAmoKjXBB/",
+  "date_publication": "2026-02-28",
+  "note": null
+ },
+ {
+  "nom": "Le Café turc",
+  "reference": "le-cafe-turc",
+  "description": "Café arabica et fleur d'oranger dans une ganache enrobée de chocolat noir.",
+  "categories": [
+   "bonbons"
+  ],
+  "collections": [
+   "ramadan"
+  ],
+  "prix_dt": 4,
+  "statut_prix": "Fictif, valeur de démonstration",
+  "unite": "la pièce",
+  "poids": null,
+  "format": null,
+  "pieces": null,
+  "saveur": "Noir, café, fleur d'oranger",
+  "variantes": [],
+  "disponibilite": "passee",
+  "personnalisable": false,
+  "verification": "confirmee",
+  "publication": "publie",
+  "photos": [
+   "cafe-turc.webp"
+  ],
+  "source": "https://www.instagram.com/p/DVRFFwijd9z/",
+  "date_publication": "2026-02-27",
+  "note": null
+ },
+ {
+  "nom": "La Chamia",
+  "reference": "la-chamia",
+  "description": "Un cœur fondant de tahina et de chocolat blanc, relevé d'éclats de fruits secs, sous une coque noire constellée.",
+  "categories": [
+   "bonbons"
+  ],
+  "collections": [
+   "ramadan"
+  ],
+  "prix_dt": 4,
+  "statut_prix": "Fictif, valeur de démonstration",
+  "unite": "la pièce",
+  "poids": null,
+  "format": null,
+  "pieces": null,
+  "saveur": "Noir, tahina",
+  "variantes": [],
+  "disponibilite": "passee",
+  "personnalisable": false,
+  "verification": "confirmee",
+  "publication": "publie",
+  "photos": [
+   "chamia.webp"
+  ],
+  "source": "https://www.instagram.com/p/DVRileHjZgR/",
+  "date_publication": "2026-02-27",
+  "note": null
+ },
+ {
+  "nom": "Dattes farcies à l'amande",
+  "reference": "dattes-farcies-a-l-amande",
+  "description": "Pâte de datte tendre, amande entière, fine coque de chocolat noir.",
+  "categories": [
+   "gourmandises"
+  ],
+  "collections": [
+   "ramadan"
+  ],
+  "prix_dt": 4,
+  "statut_prix": "Fictif, valeur de démonstration",
+  "unite": "la pièce",
+  "poids": null,
+  "format": null,
+  "pieces": null,
+  "saveur": "Noir, datte, amande",
+  "variantes": [],
+  "disponibilite": "passee",
+  "personnalisable": false,
+  "verification": "confirmee",
+  "publication": "publie",
+  "photos": [
+   "dattes-amande.webp"
+  ],
+  "source": "https://www.instagram.com/p/DVZQtG6DdnD/",
+  "date_publication": "2026-03-02",
+  "note": null
+ },
+ {
+  "nom": "Dattes Rocher",
+  "reference": "dattes-rocher",
+  "description": "Une datte ouverte sur une pâte de noisette, une noisette entière, puis un glaçage rocher.",
+  "categories": [
+   "gourmandises"
+  ],
+  "collections": [
+   "ramadan"
+  ],
+  "prix_dt": 38,
+  "statut_prix": "Fictif, valeur de démonstration",
+  "unite": "",
+  "poids": null,
+  "format": "Boîte nouée",
+  "pieces": null,
+  "saveur": null,
+  "variantes": [],
+  "disponibilite": "passee",
+  "personnalisable": false,
+  "verification": "confirmee",
+  "publication": "publie",
+  "photos": [
+   "dattes-rocher.webp"
+  ],
+  "source": "https://www.instagram.com/p/DVbY7Z_jZru/",
+  "date_publication": "2026-03-03",
+  "note": null
+ },
+ {
+  "nom": "Samsa chocolatée",
+  "reference": "samsa-chocolatee",
+  "description": "La samsa croustillante aux fruits secs, trempée dans le chocolat. Pistache et chocolat blanc, ou noisette et chocolat au lait.",
+  "categories": [
+   "gourmandises"
+  ],
+  "collections": [
+   "ramadan"
+  ],
+  "prix_dt": 5,
+  "statut_prix": "Fictif, valeur de démonstration",
+  "unite": "la pièce",
+  "poids": null,
+  "format": null,
+  "pieces": null,
+  "saveur": null,
+  "variantes": [
+   "Pistache, chocolat blanc",
+   "Noisette, chocolat au lait"
+  ],
+  "disponibilite": "passee",
+  "personnalisable": false,
+  "verification": "confirmee",
+  "publication": "publie",
+  "photos": [
+   "samsa.webp"
+  ],
+  "source": "https://www.instagram.com/p/DVWt3UGDVP3/",
+  "date_publication": "2026-03-01",
+  "note": null
+ },
+ {
+  "nom": "Mendiants signature",
+  "reference": "mendiants-signature",
+  "description": "De fins disques de chocolat noir, garnis à la main de noix, pistaches, amandes et noisettes torréfiées.",
+  "categories": [
+   "gourmandises"
+  ],
+  "collections": [
+   "signature"
+  ],
+  "prix_dt": 26,
+  "statut_prix": "Fictif, valeur de démonstration",
+  "unite": "",
+  "poids": null,
+  "format": "Boîte métal",
+  "pieces": null,
+  "saveur": null,
+  "variantes": [],
+  "disponibilite": "boutique",
+  "personnalisable": false,
+  "verification": "confirmee",
+  "publication": "publie",
+  "photos": [
+   "mendiants.webp",
+   "mendiants-trio.webp"
+  ],
+  "source": "https://www.instagram.com/p/Ddi7n01De-x/",
+  "date_publication": "2026-09-21",
+  "note": null
+ },
+ {
+  "nom": "Dragées amande et chocolat noir",
+  "reference": "dragees-amande-et-chocolat-noir",
+  "description": "Des amandes entières, roulées dans le chocolat noir.",
+  "categories": [
+   "gourmandises"
+  ],
+  "collections": [
+   "signature"
+  ],
+  "prix_dt": 18,
+  "statut_prix": "Fictif, valeur de démonstration",
+  "unite": "",
+  "poids": "100 g",
+  "format": "Bocal",
+  "pieces": null,
+  "saveur": null,
+  "variantes": [],
+  "disponibilite": "boutique",
+  "personnalisable": false,
+  "verification": "confirmee",
+  "publication": "publie",
+  "photos": [
+   "dragees.webp"
+  ],
+  "source": "https://www.instagram.com/p/DZ7sW8TjZJP/",
+  "date_publication": "2026-06-23",
+  "note": null
+ },
+ {
+  "nom": "Grignotines",
+  "reference": "grignotines",
+  "description": "Amandes grillées et crêpe dentelle prises dans le chocolat, au lait ou noir. À picorer sans compter.",
+  "categories": [
+   "gourmandises"
+  ],
+  "collections": [
+   "signature"
+  ],
+  "prix_dt": 17.5,
+  "statut_prix": "Relevé sur une étiquette (photo du catalogue, date inconnue), à vérifier",
+  "unite": "",
+  "poids": null,
+  "format": "Sachet fenêtre",
+  "pieces": null,
+  "saveur": null,
+  "variantes": [
+   "Chocolat au lait",
+   "Chocolat noir"
+  ],
+  "disponibilite": "boutique",
+  "personnalisable": false,
+  "verification": "confirmee",
+  "publication": "publie",
+  "photos": [
+   "sachets.webp",
+   "grignotines.webp"
+  ],
+  "source": "https://www.instagram.com/p/DLr-BOootvH/",
+  "date_publication": "2025-07-04",
+  "note": "Prix : étiquette lue devant un sachet sur la photo de boutique, correspondance à confirmer."
+ },
+ {
+  "nom": "Truffes et rochers",
+  "reference": "truffes-et-rochers",
+  "description": "Un assortiment de truffes poudrées et de rochers pralinés aux éclats croustillants, au lait, noirs et blancs.",
+  "categories": [
+   "gourmandises"
+  ],
+  "collections": [
+   "signature"
+  ],
+  "prix_dt": 32,
+  "statut_prix": "Fictif, valeur de démonstration",
+  "unite": "",
+  "poids": null,
+  "format": null,
+  "pieces": null,
+  "saveur": null,
+  "variantes": [],
+  "disponibilite": "boutique",
+  "personnalisable": false,
+  "verification": "confirmee",
+  "publication": "publie",
+  "photos": [
+   "truffes.webp"
+  ],
+  "source": "https://www.instagram.com/p/DOlbhM2jRT9/",
+  "date_publication": "2025-09-14",
+  "note": null
+ },
+ {
+  "nom": "Granola au chocolat noir",
+  "reference": "granola-au-chocolat-noir",
+  "description": "Flocons d'avoine, fruits secs et chocolat noir, toastés au four. Pour un yaourt, des fruits frais, ou la main dans le sachet.",
+  "categories": [
+   "petit-dejeuner"
+  ],
+  "collections": [
+   "signature"
+  ],
+  "prix_dt": 24,
+  "statut_prix": "Fictif, valeur de démonstration",
+  "unite": "",
+  "poids": null,
+  "format": "Sachet kraft",
+  "pieces": null,
+  "saveur": null,
+  "variantes": [],
+  "disponibilite": "boutique",
+  "personnalisable": false,
+  "verification": "confirmee",
+  "publication": "publie",
+  "photos": [
+   "granola.webp",
+   "granola-bol.webp"
+  ],
+  "source": "https://www.instagram.com/p/DdMoFZgDUue/",
+  "date_publication": "2026-09-12",
+  "note": null
+ },
+ {
+  "nom": "Pâte à tartiner noisette",
+  "reference": "pate-a-tartiner-noisette",
+  "description": "Une pâte brune et onctueuse, qui file de la cuillère. Faite pour le pain grillé du matin.",
+  "categories": [
+   "petit-dejeuner"
+  ],
+  "collections": [
+   "signature"
+  ],
+  "prix_dt": 26,
+  "statut_prix": "Fictif, valeur de démonstration",
+  "unite": "",
+  "poids": "250 g",
+  "format": "Pot en verre",
+  "pieces": null,
+  "saveur": null,
+  "variantes": [],
+  "disponibilite": "boutique",
+  "personnalisable": false,
+  "verification": "confirmee",
+  "publication": "publie",
+  "photos": [
+   "tartiner.webp",
+   "tartiner-coule.webp",
+   "tartine.webp"
+  ],
+  "source": "https://www.instagram.com/p/DZVjsYijVAj/",
+  "date_publication": "2026-06-08",
+  "note": null
+ },
+ {
+  "nom": "Mousse Limoncello",
+  "reference": "mousse-limoncello",
+  "description": "Citron frais et chocolat blanc, en mousse légère. À garder au frais jusqu'à la dernière minute.",
+  "categories": [
+   "mousses"
+  ],
+  "collections": [
+   "ete"
+  ],
+  "prix_dt": 14,
+  "statut_prix": "Fictif, valeur de démonstration",
+  "unite": "",
+  "poids": "150 g",
+  "format": "Pot en verre",
+  "pieces": null,
+  "saveur": null,
+  "variantes": [],
+  "disponibilite": "boutique",
+  "personnalisable": false,
+  "verification": "confirmee",
+  "publication": "publie",
+  "photos": [
+   "mousse-limoncello.webp"
+  ],
+  "source": "https://www.instagram.com/p/Dan69l5jZO9/",
+  "date_publication": "2026-07-10",
+  "note": null
+ },
+ {
+  "nom": "Mousse café",
+  "reference": "mousse-cafe",
+  "description": "L'amertume du café, la douceur du chocolat, une texture qui prend son temps.",
+  "categories": [
+   "mousses"
+  ],
+  "collections": [
+   "ete"
+  ],
+  "prix_dt": 14,
+  "statut_prix": "Fictif, valeur de démonstration",
+  "unite": "",
+  "poids": "150 g",
+  "format": "Pot en verre",
+  "pieces": null,
+  "saveur": null,
+  "variantes": [],
+  "disponibilite": "boutique",
+  "personnalisable": false,
+  "verification": "confirmee",
+  "publication": "publie",
+  "photos": [
+   "mousse-cafe.webp"
+  ],
+  "source": "https://www.instagram.com/p/DaDMuVAjfMa/",
+  "date_publication": "2026-06-26",
+  "note": null
+ },
+ {
+  "nom": "Sardines au chocolat",
+  "reference": "sardines-au-chocolat",
+  "description": "Elles sont rangées dans leur boîte, mais elles sont au lait, fourrées à la noisette et au grué de cacao.",
+  "categories": [
+   "gourmandises"
+  ],
+  "collections": [
+   "ete"
+  ],
+  "prix_dt": 29,
+  "statut_prix": "Fictif, valeur de démonstration",
+  "unite": "",
+  "poids": null,
+  "format": "Boîte de conserve",
+  "pieces": null,
+  "saveur": "Lait, noisette, grué",
+  "variantes": [
+   "Chocolat au lait",
+   "Peintes à la main"
+  ],
+  "disponibilite": "saison",
+  "personnalisable": false,
+  "verification": "confirmee",
+  "publication": "publie",
+  "photos": [
+   "sardines-lait.webp",
+   "sardines-bleues.webp"
+  ],
+  "source": "https://www.instagram.com/p/DbqHab5jX9T/",
+  "date_publication": "2026-08-05",
+  "note": null
+ },
+ {
+  "nom": "Cookies",
+  "reference": "cookies",
+  "description": "Bords croustillants, cœur moelleux, chocolat fondu et fruits secs torréfiés. Ils sortent du four de l'atelier.",
+  "categories": [
+   "biscuits"
+  ],
+  "collections": [
+   "signature"
+  ],
+  "prix_dt": 6,
+  "statut_prix": "Fictif, valeur de démonstration",
+  "unite": "la pièce",
+  "poids": null,
+  "format": null,
+  "pieces": null,
+  "saveur": null,
+  "variantes": [
+   "Tout chocolat, noisette",
+   "Pistache et fruits rouges",
+   "Chocolat et amande"
+  ],
+  "disponibilite": "boutique",
+  "personnalisable": false,
+  "verification": "confirmee",
+  "publication": "publie",
+  "photos": [
+   "cookies.webp",
+   "cookies-plaque.webp",
+   "cookies-four.webp"
+  ],
+  "source": "https://www.instagram.com/p/DdbjXMIjSVv/",
+  "date_publication": "2026-09-18",
+  "note": null
+ },
+ {
+  "nom": "Cookie géant",
+  "reference": "cookie-geant",
+  "description": "Le même cookie, format famille : chocolat fondu, praliné et noisettes, à couper en parts.",
+  "categories": [
+   "biscuits"
+  ],
+  "collections": [
+   "signature"
+  ],
+  "prix_dt": 45,
+  "statut_prix": "Fictif, valeur de démonstration",
+  "unite": "",
+  "poids": null,
+  "format": "À partager",
+  "pieces": null,
+  "saveur": null,
+  "variantes": [],
+  "disponibilite": "boutique",
+  "personnalisable": false,
+  "verification": "confirmee",
+  "publication": "publie",
+  "photos": [
+   "cookie-xxl.webp"
+  ],
+  "source": "https://www.instagram.com/p/DOtKjOBDcAV/",
+  "date_publication": "2025-09-17",
+  "note": null
+ },
+ {
+  "nom": "Ménagerie de Pâques",
+  "reference": "menagerie-de-paques",
+  "description": "Chiens, chats et canards moulés à la main, en chocolat au lait ou noir.",
+  "categories": [
+   "figurines"
+  ],
+  "collections": [
+   "paques"
+  ],
+  "prix_dt": 28,
+  "statut_prix": "Fictif, valeur de démonstration",
+  "unite": "",
+  "poids": null,
+  "format": null,
+  "pieces": null,
+  "saveur": null,
+  "variantes": [
+   "Chien",
+   "Chat",
+   "Canard garni"
+  ],
+  "disponibilite": "passee",
+  "personnalisable": false,
+  "verification": "confirmee",
+  "publication": "publie",
+  "photos": [
+   "paques-animaux.webp",
+   "paques-canard.webp"
+  ],
+  "source": "https://www.instagram.com/p/DWwy3sTjcl9/",
+  "date_publication": "2026-04-05",
+  "note": null
+ },
+ {
+  "nom": "Cloches de Pâques",
+  "reference": "cloches-de-paques",
+  "description": "Des cloches patinées d'or, nouées d'un ruban, posées sur quelques petits œufs.",
+  "categories": [
+   "figurines"
+  ],
+  "collections": [
+   "paques"
+  ],
+  "prix_dt": 30,
+  "statut_prix": "Fictif, valeur de démonstration",
+  "unite": "",
+  "poids": null,
+  "format": null,
+  "pieces": null,
+  "saveur": null,
+  "variantes": [],
+  "disponibilite": "passee",
+  "personnalisable": false,
+  "verification": "confirmee",
+  "publication": "publie",
+  "photos": [
+   "paques-cloches.webp"
+  ],
+  "source": "https://www.instagram.com/p/DWtfh1gDWhC/",
+  "date_publication": "2026-04-04",
+  "note": null
+ },
+ {
+  "nom": "Friture d'Halloween",
+  "reference": "friture-d-halloween",
+  "description": "Citrouilles, fantômes et chauves-souris, en chocolat noir, au lait et blanc.",
+  "categories": [
+   "figurines"
+  ],
+  "collections": [
+   "automne"
+  ],
+  "prix_dt": 22,
+  "statut_prix": "Fictif, valeur de démonstration",
+  "unite": "",
+  "poids": null,
+  "format": null,
+  "pieces": null,
+  "saveur": null,
+  "variantes": [],
+  "disponibilite": "passee",
+  "personnalisable": false,
+  "verification": "confirmee",
+  "publication": "publie",
+  "photos": [
+   "halloween.webp"
+  ],
+  "source": "https://www.instagram.com/p/DQPQr2vjYJv/",
+  "date_publication": "2025-10-25",
+  "note": null
+ },
+ {
+  "nom": "Bonbon ganache nature",
+  "reference": "bonbon-ganache-nature",
+  "description": "Une ganache sans détour, pour qui aime le cacao. Chocolat noir. L'un des douze bonbons signature.",
+  "categories": [
+   "bonbons"
+  ],
+  "collections": [
+   "signature"
+  ],
+  "prix_dt": 3.75,
+  "statut_prix": "Fictif, valeur de démonstration",
+  "unite": "la pièce",
+  "poids": null,
+  "format": null,
+  "pieces": null,
+  "saveur": "Noir, ganache nature",
+  "variantes": [],
+  "disponibilite": "boutique",
+  "personnalisable": false,
+  "verification": "confirmee",
+  "publication": "publie",
+  "photos": [
+   "b-ganache-paire.webp",
+   "ganache-noire.webp"
+  ],
+  "source": "https://drive.google.com/file/d/18Jo_pZR5mu15wWqXvhAdx0RkAPNuTNVe/view",
+  "date_publication": null,
+  "note": "Prix fictif, déduit du coffret 4 pièces."
+ },
+ {
+  "nom": "Bonbon orange",
+  "reference": "bonbon-orange",
+  "description": "L'orange et le chocolat noir, sous une coque cuivrée. Chocolat noir. L'un des douze bonbons signature.",
+  "categories": [
+   "bonbons"
+  ],
+  "collections": [
+   "signature"
+  ],
+  "prix_dt": 3.75,
+  "statut_prix": "Fictif, valeur de démonstration",
+  "unite": "la pièce",
+  "poids": null,
+  "format": null,
+  "pieces": null,
+  "saveur": "Noir, orange",
+  "variantes": [],
+  "disponibilite": "boutique",
+  "personnalisable": false,
+  "verification": "confirmee",
+  "publication": "publie",
+  "photos": [
+   "b-orange-paire.webp"
+  ],
+  "source": "https://drive.google.com/file/d/18Jo_pZR5mu15wWqXvhAdx0RkAPNuTNVe/view",
+  "date_publication": null,
+  "note": "Prix fictif, déduit du coffret 4 pièces."
+ },
+ {
+  "nom": "Bonbon noix de coco",
+  "reference": "bonbon-noix-de-coco",
+  "description": "Un cœur blanc de coco dans une coque éclaboussée. Chocolat noir. L'un des douze bonbons signature.",
+  "categories": [
+   "bonbons"
+  ],
+  "collections": [
+   "signature"
+  ],
+  "prix_dt": 3.75,
+  "statut_prix": "Fictif, valeur de démonstration",
+  "unite": "la pièce",
+  "poids": null,
+  "format": null,
+  "pieces": null,
+  "saveur": "Noir, noix de coco",
+  "variantes": [],
+  "disponibilite": "boutique",
+  "personnalisable": false,
+  "verification": "confirmee",
+  "publication": "publie",
+  "photos": [
+   "b-coco-paire.webp"
+  ],
+  "source": "https://drive.google.com/file/d/18Jo_pZR5mu15wWqXvhAdx0RkAPNuTNVe/view",
+  "date_publication": null,
+  "note": "Prix fictif, déduit du coffret 4 pièces."
+ },
+ {
+  "nom": "Bonbon amandes",
+  "reference": "bonbon-amandes",
+  "description": "Praliné amande et paillettes croustillantes. Chocolat noir. L'un des douze bonbons signature.",
+  "categories": [
+   "bonbons"
+  ],
+  "collections": [
+   "signature"
+  ],
+  "prix_dt": 3.75,
+  "statut_prix": "Fictif, valeur de démonstration",
+  "unite": "la pièce",
+  "poids": null,
+  "format": null,
+  "pieces": null,
+  "saveur": "Noir, amandes",
+  "variantes": [],
+  "disponibilite": "boutique",
+  "personnalisable": false,
+  "verification": "confirmee",
+  "publication": "publie",
+  "photos": [
+   "b-amande-paire.webp",
+   "amande-coupe.webp"
+  ],
+  "source": "https://drive.google.com/file/d/18Jo_pZR5mu15wWqXvhAdx0RkAPNuTNVe/view",
+  "date_publication": null,
+  "note": "Prix fictif, déduit du coffret 4 pièces."
+ },
+ {
+  "nom": "Bonbon noisettes",
+  "reference": "bonbon-noisettes",
+  "description": "Une noisette entière au milieu du praliné : la préférée des clients, selon la maison. Chocolat au lait. L'un des douze bonbons signature.",
+  "categories": [
+   "bonbons"
+  ],
+  "collections": [
+   "signature"
+  ],
+  "prix_dt": 3.75,
+  "statut_prix": "Fictif, valeur de démonstration",
+  "unite": "la pièce",
+  "poids": null,
+  "format": null,
+  "pieces": null,
+  "saveur": "Au lait, noisettes",
+  "variantes": [],
+  "disponibilite": "boutique",
+  "personnalisable": false,
+  "verification": "confirmee",
+  "publication": "publie",
+  "photos": [
+   "b-noisette-paire.webp",
+   "noisette-coupe.webp"
+  ],
+  "source": "https://drive.google.com/file/d/18Jo_pZR5mu15wWqXvhAdx0RkAPNuTNVe/view",
+  "date_publication": null,
+  "note": "Prix fictif, déduit du coffret 4 pièces."
+ },
+ {
+  "nom": "Bonbon spéculoos",
+  "reference": "bonbon-speculoos",
+  "description": "Le biscuit épicé, en miettes sur une ganache au lait. Chocolat au lait. L'un des douze bonbons signature.",
+  "categories": [
+   "bonbons"
+  ],
+  "collections": [
+   "signature"
+  ],
+  "prix_dt": 3.75,
+  "statut_prix": "Fictif, valeur de démonstration",
+  "unite": "la pièce",
+  "poids": null,
+  "format": null,
+  "pieces": null,
+  "saveur": "Au lait, spéculoos",
+  "variantes": [],
+  "disponibilite": "boutique",
+  "personnalisable": false,
+  "verification": "confirmee",
+  "publication": "publie",
+  "photos": [
+   "b-speculoos-paire.webp"
+  ],
+  "source": "https://drive.google.com/file/d/18Jo_pZR5mu15wWqXvhAdx0RkAPNuTNVe/view",
+  "date_publication": null,
+  "note": "Prix fictif, déduit du coffret 4 pièces."
+ },
+ {
+  "nom": "Bonbon caramel beurre salé",
+  "reference": "bonbon-caramel-beurre-sale",
+  "description": "Un caramel coulant sous une vague turquoise. Chocolat au lait. L'un des douze bonbons signature.",
+  "categories": [
+   "bonbons"
+  ],
+  "collections": [
+   "signature"
+  ],
+  "prix_dt": 3.75,
+  "statut_prix": "Fictif, valeur de démonstration",
+  "unite": "la pièce",
+  "poids": null,
+  "format": null,
+  "pieces": null,
+  "saveur": "Au lait, caramel beurre salé",
+  "variantes": [],
+  "disponibilite": "boutique",
+  "personnalisable": false,
+  "verification": "confirmee",
+  "publication": "publie",
+  "photos": [
+   "b-caramel-paire.webp"
+  ],
+  "source": "https://drive.google.com/file/d/18Jo_pZR5mu15wWqXvhAdx0RkAPNuTNVe/view",
+  "date_publication": null,
+  "note": "Prix fictif, déduit du coffret 4 pièces."
+ },
+ {
+  "nom": "Bonbon café",
+  "reference": "bonbon-cafe",
+  "description": "Ganache au café, coque marbrée de crème. Chocolat au lait. L'un des douze bonbons signature.",
+  "categories": [
+   "bonbons"
+  ],
+  "collections": [
+   "signature"
+  ],
+  "prix_dt": 3.75,
+  "statut_prix": "Fictif, valeur de démonstration",
+  "unite": "la pièce",
+  "poids": null,
+  "format": null,
+  "pieces": null,
+  "saveur": "Au lait, café",
+  "variantes": [],
+  "disponibilite": "boutique",
+  "personnalisable": false,
+  "verification": "confirmee",
+  "publication": "publie",
+  "photos": [
+   "b-cafe-paire.webp"
+  ],
+  "source": "https://drive.google.com/file/d/18Jo_pZR5mu15wWqXvhAdx0RkAPNuTNVe/view",
+  "date_publication": null,
+  "note": "Prix fictif, déduit du coffret 4 pièces."
+ },
+ {
+  "nom": "Bonbon fruits rouges",
+  "reference": "bonbon-fruits-rouges",
+  "description": "Fruits rouges et ganache rosée, coque piquée de rouge. Chocolat blanc. L'un des douze bonbons signature.",
+  "categories": [
+   "bonbons"
+  ],
+  "collections": [
+   "signature"
+  ],
+  "prix_dt": 3.75,
+  "statut_prix": "Fictif, valeur de démonstration",
+  "unite": "la pièce",
+  "poids": null,
+  "format": null,
+  "pieces": null,
+  "saveur": "Blanc, fruits rouges",
+  "variantes": [],
+  "disponibilite": "boutique",
+  "personnalisable": false,
+  "verification": "confirmee",
+  "publication": "publie",
+  "photos": [
+   "b-fruits-rouges-paire.webp"
+  ],
+  "source": "https://drive.google.com/file/d/18Jo_pZR5mu15wWqXvhAdx0RkAPNuTNVe/view",
+  "date_publication": null,
+  "note": "Prix fictif, déduit du coffret 4 pièces."
+ },
+ {
+  "nom": "Bonbon citron",
+  "reference": "bonbon-citron",
+  "description": "Du citron, et rien pour l’adoucir que le chocolat blanc. Chocolat blanc. L'un des douze bonbons signature.",
+  "categories": [
+   "bonbons"
+  ],
+  "collections": [
+   "signature"
+  ],
+  "prix_dt": 3.75,
+  "statut_prix": "Fictif, valeur de démonstration",
+  "unite": "la pièce",
+  "poids": null,
+  "format": null,
+  "pieces": null,
+  "saveur": "Blanc, citron",
+  "variantes": [],
+  "disponibilite": "boutique",
+  "personnalisable": false,
+  "verification": "confirmee",
+  "publication": "publie",
+  "photos": [
+   "b-citron-paire.webp"
+  ],
+  "source": "https://drive.google.com/file/d/18Jo_pZR5mu15wWqXvhAdx0RkAPNuTNVe/view",
+  "date_publication": null,
+  "note": "Prix fictif, déduit du coffret 4 pièces."
+ },
+ {
+  "nom": "Bonbon pistache",
+  "reference": "bonbon-pistache",
+  "description": "Praliné pistache et pistache entière. Chocolat blanc. L'un des douze bonbons signature.",
+  "categories": [
+   "bonbons"
+  ],
+  "collections": [
+   "signature"
+  ],
+  "prix_dt": 3.75,
+  "statut_prix": "Fictif, valeur de démonstration",
+  "unite": "la pièce",
+  "poids": null,
+  "format": null,
+  "pieces": null,
+  "saveur": "Blanc, pistache",
+  "variantes": [],
+  "disponibilite": "boutique",
+  "personnalisable": false,
+  "verification": "confirmee",
+  "publication": "publie",
+  "photos": [
+   "b-pistache-paire.webp",
+   "pistache-coupe.webp"
+  ],
+  "source": "https://drive.google.com/file/d/18Jo_pZR5mu15wWqXvhAdx0RkAPNuTNVe/view",
+  "date_publication": null,
+  "note": "Prix fictif, déduit du coffret 4 pièces."
+ },
+ {
+  "nom": "Bonbon fraise vanille",
+  "reference": "bonbon-fraise-vanille",
+  "description": "Une ganache vanille qui cache un cœur de fraise. Chocolat blanc. L'un des douze bonbons signature.",
+  "categories": [
+   "bonbons"
+  ],
+  "collections": [
+   "signature"
+  ],
+  "prix_dt": 3.75,
+  "statut_prix": "Fictif, valeur de démonstration",
+  "unite": "la pièce",
+  "poids": null,
+  "format": null,
+  "pieces": null,
+  "saveur": "Blanc, fraise vanille",
+  "variantes": [],
+  "disponibilite": "boutique",
+  "personnalisable": false,
+  "verification": "confirmee",
+  "publication": "publie",
+  "photos": [
+   "b-fraise-vanille-paire.webp"
+  ],
+  "source": "https://drive.google.com/file/d/18Jo_pZR5mu15wWqXvhAdx0RkAPNuTNVe/view",
+  "date_publication": null,
+  "note": "Prix fictif, déduit du coffret 4 pièces."
+ }
+]

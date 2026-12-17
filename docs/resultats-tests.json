@@ -1,0 +1,217 @@
+[
+ {
+  "test": "Accueil : titre",
+  "reussi": true,
+  "detail": ""
+ },
+ {
+  "test": "Recherche sans accents",
+  "reussi": true,
+  "detail": ""
+ },
+ {
+  "test": "Bonbons signature : changement de saveur",
+  "reussi": true,
+  "detail": ""
+ },
+ {
+  "test": "Filtre par catégorie",
+  "reussi": true,
+  "detail": "62 créations puis 9 créations"
+ },
+ {
+  "test": "Filtres combinés",
+  "reussi": true,
+  "detail": "7 créations"
+ },
+ {
+  "test": "Tri par prix croissant",
+  "reussi": true,
+  "detail": "[14.0, 20.0, 22.0, 22.0, 24.0, 24.0, 28.0]"
+ },
+ {
+  "test": "Réinitialisation",
+  "reussi": true,
+  "detail": ""
+ },
+ {
+  "test": "État vide",
+  "reussi": true,
+  "detail": ""
+ },
+ {
+  "test": "Galerie et zoom",
+  "reussi": true,
+  "detail": ""
+ },
+ {
+  "test": "WhatsApp simulé, message prérempli",
+  "reussi": true,
+  "detail": ""
+ },
+ {
+  "test": "Étape bloquée sans occasion",
+  "reussi": true,
+  "detail": ""
+ },
+ {
+  "test": "Capacité respectée",
+  "reussi": true,
+  "detail": ""
+ },
+ {
+  "test": "Retrait d’un bonbon",
+  "reussi": true,
+  "detail": ""
+ },
+ {
+  "test": "Estimation (15 + 3) x 3",
+  "reussi": true,
+  "detail": "54 DT"
+ },
+ {
+  "test": "Validation du formulaire",
+  "reussi": true,
+  "detail": ""
+ },
+ {
+  "test": "Demande enregistrée",
+  "reussi": true,
+  "detail": ""
+ },
+ {
+  "test": "Demande visible dans l’administration",
+  "reussi": true,
+  "detail": ""
+ },
+ {
+  "test": "Changement de statut",
+  "reussi": true,
+  "detail": ""
+ },
+ {
+  "test": "Export CSV des demandes",
+  "reussi": true,
+  "detail": ""
+ },
+ {
+  "test": "Prix modifié, conservé après rechargement",
+  "reussi": true,
+  "detail": "4,500 DT la pièce"
+ },
+ {
+  "test": "Mention « indicatif » retirée une fois confirmé",
+  "reussi": true,
+  "detail": ""
+ },
+ {
+  "test": "Publication refusée sans photo",
+  "reussi": true,
+  "detail": ""
+ },
+ {
+  "test": "Création puis publication",
+  "reussi": true,
+  "detail": ""
+ },
+ {
+  "test": "Dépublication : fiche invisible",
+  "reussi": true,
+  "detail": ""
+ },
+ {
+  "test": "Confirmation avant suppression",
+  "reussi": true,
+  "detail": ""
+ },
+ {
+  "test": "Suppression",
+  "reussi": true,
+  "detail": ""
+ },
+ {
+  "test": "Hausse groupée de 10 %",
+  "reussi": true,
+  "detail": ""
+ },
+ {
+  "test": "Nouvelle catégorie visible sur le site",
+  "reussi": true,
+  "detail": ""
+ },
+ {
+  "test": "Titre de l’accueil modifiable",
+  "reussi": true,
+  "detail": ""
+ },
+ {
+  "test": "Configurateur désactivable",
+  "reussi": true,
+  "detail": ""
+ },
+ {
+  "test": "Import d’une photo",
+  "reussi": true,
+  "detail": ""
+ },
+ {
+  "test": "Recadrage",
+  "reussi": true,
+  "detail": ""
+ },
+ {
+  "test": "Import : aperçu, doublons et erreurs",
+  "reussi": true,
+  "detail": "Nouveau : 1\nMise à jour : 1\nIdentique : 0\nErreur : 3"
+ },
+ {
+  "test": "Import appliqué",
+  "reussi": true,
+  "detail": ""
+ },
+ {
+  "test": "Ajout d’une publication",
+  "reussi": true,
+  "detail": ""
+ },
+ {
+  "test": "Historique",
+  "reussi": true,
+  "detail": ""
+ },
+ {
+  "test": "Éditeur : accès réservé",
+  "reussi": true,
+  "detail": ""
+ },
+ {
+  "test": "Réinitialisation de la démo",
+  "reussi": true,
+  "detail": ""
+ },
+ {
+  "test": "Liens internes (88 pages)",
+  "reussi": true,
+  "detail": "[]"
+ },
+ {
+  "test": "Médias intégrés",
+  "reussi": true,
+  "detail": "115"
+ },
+ {
+  "test": "Aucun débordement, 7 largeurs",
+  "reussi": true,
+  "detail": "[]"
+ },
+ {
+  "test": "Cibles tactiles d’au moins 24 px (WCAG 2.2)",
+  "reussi": true,
+  "detail": "[]"
+ },
+ {
+  "test": "Aucune erreur JavaScript",
+  "reussi": true,
+  "detail": "[]"
+ }
+]

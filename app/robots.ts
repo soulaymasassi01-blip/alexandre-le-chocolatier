@@ -1,0 +1,1 @@
+import { NOINDEX, SITE_URL } from '../src/lib/env'; export default function robots() { return !NOINDEX ? { rules: { userAgent: '*', disallow: ['/admin', '/connexion'] }, sitemap: `${SITE_URL}/sitemap.xml` } : { rules: { userAgent: '*', disallow: '/' } }; }

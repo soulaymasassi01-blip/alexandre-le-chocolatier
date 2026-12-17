@@ -1,0 +1,2 @@
+import { loadDB } from '../src/lib/server'; import { LIVE, NOINDEX, SITE_URL } from '../src/lib/env'; export const revalidate = 3600;
+export default async function sitemap() { if (!LIVE || NOINDEX) return []; const db = await loadDB(); return ['', '/creations', '/collections', '/offrir', '/coffret', '/univers', '/entreprises', '/sur-mesure', '/contact', ...db.products.map(p => `/creations/${p.slug}`), ...db.collections.map(c => `/collections/${c.slug}`)].map(u => ({ url: SITE_URL + u })); }

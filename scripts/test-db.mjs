@@ -1,0 +1,28 @@
+// Joue les migrations et le contenu de départ sur PostgreSQL (PGlite), puis vérifie les droits.
+import { PGlite } from '@electric-sql/pglite'; import { readFileSync } from 'node:fs';
+const db = new PGlite(); let ko = 0; const ok = (n, c) => { console.log(c ? 'OK ' : 'KO ', n); if (!c) ko++; };
+await db.exec(`create role anon; create role authenticated; create schema auth; create table auth.users(id uuid primary key); create function auth.uid() returns uuid language sql stable as $$ select nullif(current_setting('app.uid',true),'')::uuid $$; grant usage on schema auth, public to anon, authenticated; grant execute on function auth.uid() to anon, authenticated; create schema storage; create table storage.buckets(id text primary key,name text,public boolean,file_size_limit bigint,allowed_mime_types text[]); create table storage.objects(id uuid,bucket_id text); alter table storage.objects enable row level security;`);
+for (const f of ['migrations/0001_schema.sql', 'migrations/0002_storage.sql', 'seed.sql']) await db.exec(readFileSync('supabase/' + f, 'utf8')); ok('Migrations et contenu de départ', true);
+const A = '00000000-0000-0000-0000-00000000000a', E = '00000000-0000-0000-0000-00000000000e', X = '00000000-0000-0000-0000-0000000000ff';
+await db.exec(`insert into auth.users values ('${A}'),('${E}'),('${X}'); insert into profiles(id,role_id) values ('${A}','admin'),('${E}','editor');`);
+const as = async (role, uid, sql) => { await db.exec(`set role ${role}; set app.uid='${uid}'`); try { return await db.query(sql); } catch (e) { return { error: e.message }; } finally { await db.exec('reset role'); } };
+const n = async (...a) => { const r = await as(...a); return r.error ? r.error : r.rows.length; };
+ok('Visiteur : voit les 62 produits publiés', await n('anon', '', 'select id from products') === 62);
+ok('Visiteur : aucun brouillon', await n('anon', '', "select id from products where publication<>'publie'") === 0);
+ok('Visiteur : note interne illisible', String(await n('anon', '', 'select internal_note from products')).includes('denied'));
+for (const t of ['requests', 'audit_logs', 'profiles', 'request_limits']) ok(`Visiteur : ${t} fermé`, String(await n('anon', '', `select * from ${t}`)).includes('denied'));
+ok('Visiteur : ne modifie pas un prix', !!(await as('anon', '', 'update products set price_millimes=1')).error);
+const R = `select submit_request('{"kind":"contact","name":"Test","email":"a@b.tn"}','x')`; let last; for (let i = 0; i < 5; i++) last = await as('anon', '', R); ok('Visiteur : 5 demandes acceptées', !last.error); ok('Visiteur : 6e demande refusée', (await as('anon', '', R)).error?.includes('Trop de demandes')); ok('Demande sans e-mail valide refusée', !!(await as('anon', '', `select submit_request('{"kind":"contact","name":"T","email":"non"}','y')`)).error);
+ok('Compte sans profil : ne voit rien', await n('authenticated', X, 'select id from requests') === 0 && await n('authenticated', X, 'select id from products') === 0);
+ok('Compte sans profil : ne peut pas se donner un rôle', !!(await as('authenticated', X, `insert into profiles(id,role_id) values ('${X}','admin')`)).error);
+ok('Éditeur : lit les demandes', await n('authenticated', E, 'select id from requests') === 5);
+ok('Éditeur : modifie un prix', (await as('authenticated', E, "update products set price_millimes=4500 where id='granite' returning id")).rows?.length === 1);
+ok('Éditeur : ne supprime pas', (await as('authenticated', E, "delete from products where id='granite' returning id")).rows?.length === 0);
+ok('Éditeur : ne change pas les paramètres', (await as('authenticated', E, "update site_settings set brand='x' returning id")).rows?.length === 0);
+await as('authenticated', E, `update profiles set role_id='admin' where id='${E}'`); ok('Éditeur : ne change pas son rôle', (await db.query(`select role_id from profiles where id='${E}'`)).rows[0].role_id === 'editor');
+const p = JSON.parse((await db.query("select to_jsonb(p) j from products p where id='cookies'")).rows.map(r => JSON.stringify(r.j))[0]); const sp = { ...p, category_ids: ['biscuits'], collection_ids: ['signature'], images: ['cookies-four.webp', 'cookies.webp'], variants: [{ name: 'Seul', price_millimes: 7000 }] };
+ok('Éditeur : enregistre une fiche complète', !(await as('authenticated', E, `select save_product('${JSON.stringify(sp).replace(/'/g, "''")}'::jsonb)`)).error && (await db.query("select media_id from product_images where product_id='cookies' order by position")).rows[0].media_id === 'cookies-four.webp');
+ok('Visiteur : save_product refusé', !!(await as('anon', '', `select save_product('{}')`)).error);
+ok('Prix négatif refusé', !!(await as('authenticated', A, "update products set price_millimes=-1 where id='granite'")).error); ok('Photo utilisée : suppression refusée', !!(await as('authenticated', A, "delete from media where id='granite.webp'")).error);
+ok('Administrateur : supprime', (await as('authenticated', A, "delete from products where id='granite' returning id")).rows?.length === 1);
+console.log(ko ? `${ko} échec(s)` : 'Tout est conforme'); process.exit(ko ? 1 : 0);

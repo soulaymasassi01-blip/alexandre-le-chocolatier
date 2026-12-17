@@ -1,0 +1,3 @@
+import { Suspense } from 'react'; import { redirect } from 'next/navigation'; import NextShell from '../../../src/lib/NextShell'; import { loadDB, me } from '../../../src/lib/server'; import { LIVE } from '../../../src/lib/env';
+export const dynamic = 'force-dynamic'; export const metadata = { title: 'Administration', robots: { index: false, follow: false } };
+export default async function Page() { const u = LIVE ? await me() : null; if (LIVE && !u) redirect('/connexion'); return <Suspense><NextShell db={await loadDB(true)} live={LIVE} admin role={u ? (u.role === 'admin' ? 'Administrateur' : 'Éditeur') : undefined} /></Suspense>; }

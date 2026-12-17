@@ -1,0 +1,12 @@
+// Produit les inventaires de docs/ et supabase/seed.sql depuis src/data/seed.ts.
+import { writeFileSync } from 'node:fs'; import { seed } from '../src/data/seed.ts';
+const q = (v: unknown): string => v == null ? 'null' : typeof v === 'number' || typeof v === 'boolean' ? String(v) : Array.isArray(v) ? (v.length ? `array[${v.map(q)}]::text[]` : `'{}'`) : `'${String(v).replace(/'/g, "''")}'`;
+const out = ["-- Contenu de départ, généré par `npm run docs:inventory`. Prix fictifs et relevés : à confirmer avant la mise en ligne.", 'begin;'];
+for (const t of ['media', 'categories', 'collections'] as const) ins(t);
+for (const p of seed.products) out.push(`select save_product(${q(JSON.stringify(p))}::jsonb);`);
+for (const t of ['flavors', 'gift_boxes', 'customization_options', 'instagram_posts', 'homepage_sections', 'site_settings'] as const) ins(t);
+function ins(t: keyof typeof seed) { for (const r of seed[t] as unknown as Record<string, unknown>[]) { const e = Object.entries(r).map(([k, v]) => [k, /_at$|^date$/.test(k) && v === '' ? null : v] as const); out.push(`insert into ${t} (${e.map(x => x[0])}) values (${e.map(x => q(x[1]))}) on conflict (id) do nothing;`); } }
+writeFileSync('supabase/seed.sql', [...out, 'commit;', ''].join('\n'));
+writeFileSync('docs/product-inventory.json', JSON.stringify(seed.products.map(p => ({ nom: p.name, reference: p.slug, description: p.description, categories: p.category_ids, collections: p.collection_ids, prix_dt: p.price_millimes == null ? null : p.price_millimes / 1000, statut_prix: { fictif: 'Fictif, valeur de démonstration', releve: 'Relevé sur une étiquette (photo du catalogue, date inconnue), à vérifier', confirme: 'Confirmé' }[p.price_status], unite: p.unit, poids: p.weight || null, format: p.format || null, pieces: p.pieces, saveur: p.flavor || null, variantes: p.variants.map(v => v.name), disponibilite: p.availability, personnalisable: p.customizable, verification: p.verification, publication: p.publication, photos: p.images, source: p.source_url, date_publication: p.source_date || null, note: p.internal_note || null })), null, 1));
+writeFileSync('docs/assets-inventory.json', JSON.stringify(seed.media.map(m => ({ fichier: m.src, classement: m.kind, texte_alternatif: m.alt, produits: seed.products.filter(p => p.images.includes(m.id)).map(p => p.slug), source: m.source_url, date_publication: m.published_at || null, droits: 'À obtenir auprès de la maison' })), null, 1));
+console.log(seed.products.length, 'produits,', seed.media.length, 'médias');
